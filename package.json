@@ -1,0 +1,22 @@
+{
+  "name": "gateway-watchdog",
+  "version": "1.0.0",
+  "description": "Auto-restart OpenClaw Gateway when it crashes or stops unexpectedly",
+  "main": "scripts/watchdog.sh",
+  "scripts": {
+    "install": "bash scripts/install.sh",
+    "start": "bash scripts/watchdog.sh start",
+    "stop": "bash scripts/watchdog.sh stop",
+    "status": "bash scripts/watchdog.sh status"
+  },
+  "keywords": ["openclaw", "gateway", "watchdog", "auto-restart", "daemon"],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/skill-gateway-watchdog.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
